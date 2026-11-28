@@ -800,6 +800,9 @@
     "id": "FEATHER_FALLING",
     "name": "Feather Falling",
     "max_level": 10,
+    "per_item_overrides": {
+      "item:spring_boots": 20
+    },
     "sources": [
       {
         "name": "Enchantment Table",
