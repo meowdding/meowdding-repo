@@ -30,23 +30,30 @@ object RemoteRepo {
     private var version: String? = null
     private var isInitialized = false
     var forceBackupRepo: Boolean = false
+    var forceLocalRepo: Boolean = false
 
     fun initialize(cacheDirectory: Path, version: String = "main", callback: () -> Unit) {
         if (isInitialized) return
         RemoteRepoLogger.info("Initializing remote repo!")
         RemoteRepo.cacheDirectory = cacheDirectory
         RemoteRepo.version = version.takeUnless { it == "main" }
-        val httpClient = HttpClient.newBuilder().followRedirects(HttpClient.Redirect.ALWAYS).build()
 
-        val currentRepoHash = cacheDirectory.resolve("index.json.sha").takeIf { it.exists() }?.readText(Charsets.UTF_8)
-        val remoteRepoHash = httpClient.get("index.json.sha")
+        if (forceLocalRepo) {
+            RemoteRepoLogger.info("Forcing local repo, skipping remote check and backup fallback!")
+            cacheDirectory.createDirectories()
+        } else {
+            val httpClient = HttpClient.newBuilder().followRedirects(HttpClient.Redirect.ALWAYS).build()
 
-        if (remoteRepoHash == null || forceBackupRepo) {
-            RemoteRepoLogger.info("Failed to load repo data, falling back to backup copy!")
-            loadBackupRepo()
-        } else if (currentRepoHash != remoteRepoHash) {
-            RemoteRepoLogger.info("Hash missmatch, updating local copy!")
-            httpClient.downloadOrUpdate(remoteRepoHash)
+            val currentRepoHash = cacheDirectory.resolve("index.json.sha").takeIf { it.exists() }?.readText(Charsets.UTF_8)
+            val remoteRepoHash = httpClient.get("index.json.sha")
+
+            if (remoteRepoHash == null || forceBackupRepo) {
+                RemoteRepoLogger.info("Failed to load repo data, falling back to backup copy!")
+                loadBackupRepo()
+            } else if (currentRepoHash != remoteRepoHash) {
+                RemoteRepoLogger.info("Hash missmatch, updating local copy!")
+                httpClient.downloadOrUpdate(remoteRepoHash)
+            }
         }
 
         RemoteRepoLogger.info("Finished loading repo!")
