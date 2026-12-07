@@ -630,7 +630,10 @@
     "max_level": 10,
     "per_item_overrides": {
       "item:stonk_pickaxe": 6,
-      "item:promising_axe": 5
+      "item:promising_axe": 5,
+      "#pickaxe": 10,
+      "#hoe": 5,
+      "#drill": 10
     },
     "sources": [
       {
