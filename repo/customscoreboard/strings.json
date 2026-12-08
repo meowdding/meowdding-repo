@@ -4,5 +4,6 @@
     "EventDungeons.f3guardianRegex": " - (?:Healthy|Reinforced|Laser|Chaos) [\\w,.]*.",
     "EventMagmaBoss.healthBarRegex": "(?:\\d+(?:\\.\\d)?M|\\d+k)/10M.",
     "EventDamage.hpRegex": "(?:Protector|Dragon) HP: [\\d,.]* .",
-    "PurseElement.purseRegex": "(?:Purse|Piggy): [\\d,.]+.*"
+    "PurseElement.purseRegex": "(?:Purse|Piggy): [\\d,.]+.*",
+    "UnknownLinesHandler.brokenLinesRegexes": ["^Traveling Zoo: .*"]
 }
