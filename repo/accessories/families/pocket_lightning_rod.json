@@ -1,0 +1,9 @@
+{
+  "family": "lightning_rod",
+  "tiers": [
+    "item:pocket_lightning_rod",
+    "item:exposed_pocket_lightning_rod",
+    "item:weathered_pocket_lightning_rod",
+    "item:oxidized_pocket_lightning_rod"
+  ]
+}

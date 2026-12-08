@@ -1,4 +1,7 @@
 {
   "family": "experience",
-  "tiers": "item:experience_artifact"
+  "tiers": [
+    "item:experience_ring",
+    "item:experience_artifact"
+  ]
 }
