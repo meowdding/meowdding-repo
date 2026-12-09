@@ -5,5 +5,9 @@
     "EventMagmaBoss.healthBarRegex": "(?:\\d+(?:\\.\\d)?M|\\d+k)/10M.",
     "EventDamage.hpRegex": "(?:Protector|Dragon) HP: [\\d,.]* .",
     "PurseElement.purseRegex": "(?:Purse|Piggy): [\\d,.]+.*",
-    "UnknownLinesHandler.brokenLinesRegexes": ["^Traveling Zoo .*"]
+    "UnknownLinesHandler.brokenLinesRegexes": [
+      "^Traveling Zoo .*",
+      "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
+      "(?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?"
+    ]
 }
