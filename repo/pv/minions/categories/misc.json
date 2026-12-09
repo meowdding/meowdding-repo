@@ -3,8 +3,6 @@
     "display": "skyblock:flower_generator_12",
     "title": "Misc Minions",
     "minions": [
-        "CLAY",
-        "FISHING",
         "FLOWER"
     ]
 }

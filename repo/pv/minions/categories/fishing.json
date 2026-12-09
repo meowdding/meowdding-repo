@@ -1,0 +1,13 @@
+{
+  "index": 4,
+  "display": "skyblock:cod_generator_12",
+  "title": "Misc Minions",
+  "minions": [
+    "CLAY",
+    "COD",
+    "SALMON",
+    "PUFFERFISH",
+    "TROPICAL_FISH",
+    "LILY_PAD"
+  ]
+}
