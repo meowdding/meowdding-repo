@@ -46,6 +46,7 @@
     "items": [
       "COAL",
       "COBBLESTONE",
+      "COPPER_INGOT",
       "DIAMOND",
       "EMERALD",
       "ENDER_STONE",
@@ -91,6 +92,8 @@
       "ENCHANTED_COAL",
       "ENCHANTED_COAL_BLOCK",
       "ENCHANTED_COBBLESTONE",
+      "ENCHANTED_COPPER_BLOCK",
+      "ENCHANTED_COPPER_INGOT",
       "ENCHANTED_DIAMOND",
       "ENCHANTED_DIAMOND_BLOCK",
       "ENCHANTED_EMERALD",
