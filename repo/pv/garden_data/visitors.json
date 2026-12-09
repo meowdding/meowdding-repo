@@ -14,7 +14,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Andrew",
+    "name": "Blacksmith Andrew",
     "id": "andrew"
   },
   {
@@ -38,7 +38,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Duke",
+    "name": "Old Man Duke",
     "id": "duke"
   },
   {
@@ -92,14 +92,8 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Felix",
+    "name": "Fisherman Felix",
     "id": "felix"
-  },
-  {
-    "rarity": "UNCOMMON",
-    "skin": "eyJ0aW1lc3RhbXAiOjE1NTk1NzQ0MjU3OTEsInByb2ZpbGVJZCI6ImZkNjBmMzZmNTg2MTRmMTJiM2NkNDdjMmQ4NTUyOTlhIiwicHJvZmlsZU5hbWUiOiJSZWFkIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNjc1ZjA3MWVmYjBjZjI3YmYxNjA4MWUzZjgyZjliNWY4YWU4OGVjYTllZTk1MjNiNjIxNmU2MTdmNmY0NWM5In19fQ==",
-    "name": "Fisherman Gerald",
-    "id": "fisherman"
   },
   {
     "rarity": "UNCOMMON",
@@ -140,7 +134,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Jack",
+    "name": "Farmer Jack",
     "id": "jack"
   },
   {
@@ -152,7 +146,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Jamie",
+    "name": "Cartographer Jamie",
     "id": "jamie"
   },
   {
@@ -164,19 +158,19 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Leo",
+    "name": "Butcher Leo",
     "id": "leo"
   },
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Liam",
+    "name": "Leatherworker Liam",
     "id": "liam"
   },
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Librarian",
+    "name": "Master Librarian",
     "id": "librarian"
   },
   {
@@ -188,7 +182,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Lynn",
+    "name": "Librarian Lynn",
     "id": "lynn"
   },
   {
@@ -242,7 +236,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Ryu",
+    "name": "Fletcher Ryu",
     "id": "ryu"
   },
   {
@@ -260,7 +254,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Stella",
+    "name": "Shepherd Stella",
     "id": "stella"
   },
   {
@@ -278,7 +272,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Tom",
+    "name": "Toolsmith Tom",
     "id": "tom"
   },
   {
@@ -290,7 +284,7 @@
   {
     "rarity": "UNCOMMON",
     "item": "villager_spawn_egg",
-    "name": "Vex",
+    "name": "Cleric Vex",
     "id": "vex"
   },
   {
@@ -500,7 +494,7 @@
   {
     "rarity": "RARE",
     "skin": "ewogICJ0aW1lc3RhbXAiIDogMTYxMjgwOTU0ODAzMCwKICAicHJvZmlsZUlkIiA6ICIzOTg5OGFiODFmMjU0NmQxOGIyY2ExMTE1MDRkZGU1MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNeVV1aWRJcyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82ODVlODNhMDk5NTFhMmMyZGI3ODM2MGJjOTU0NmJiMGQ0NTQ5NzViNWU1YTM0NGNhMWRhZmY0MDhhNjdlOWYxIgogICAgfQogIH0KfQ==",
-    "name": "Archeologist",
+    "name": "Archaeologist",
     "id": "archaeologist"
   },
   {
@@ -652,6 +646,12 @@
     "skin": "eyJ0aW1lc3RhbXAiOjE1ODU1NDUxNzU2NjgsInByb2ZpbGVJZCI6IjllOGI4NzQ3YTMxNzQ0ZTY4YTQ4NzEzMzQwM2I0ZDM1IiwicHJvZmlsZU5hbWUiOiJFdmlsRGN0ciIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiY2Y3M2E0NjAzYjVhYTU0OTFjZWZjMTU1Zjc3MGRlMWE4MjQ2NmE1ODUwNjA0YmE1ZWEyNDk4MGNiNTQ3OSJ9fX0=",
     "name": "Zog",
     "id": "zog"
+  },
+  {
+    "rarity": "RARE",
+    "skin": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzcwODM3MTAxNywKICAicHJvZmlsZUlkIiA6ICI0MjEwNTYxMWQxZjM0NzAyOTQ4NjE3OTYzMDY3NjY2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUcmlraXRyYWthdGVsYXp6IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk3M2VjMmFkMzgxZmM4ODMxYThhNmEyMzhmMzhkODAwNmNhNTFkNTY1NDJkZDk5MTllNDk1NWI5YWM4OWFmNGQiCiAgICB9CiAgfQp9",
+    "name": "Odger",
+    "id": "odger"
   },
   {
     "rarity": "LEGENDARY",
