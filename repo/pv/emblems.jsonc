@@ -148,7 +148,7 @@
     },
     // Catacombs
     {
-        "id": "CATACOMBS_SWORD", // U
+        "id": "CATACOMBS_SWORDS", // U
         "family": "CATACOMBS",
         "name": "Catacombs Sword",
         "icon": {
@@ -157,7 +157,7 @@
         }
     },
     {
-        "id": "GOLDEN_CATACOMBS_SWORD", // U
+        "id": "GOLDEN_CATACOMBS_SWORDS",
         "family": "CATACOMBS",
         "name": "Golden Catacombs Sword",
         "icon": {
