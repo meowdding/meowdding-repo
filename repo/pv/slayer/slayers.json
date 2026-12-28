@@ -30,7 +30,8 @@
             "@from": "slayer_levels"
         },
         "xp": {
-            "@from": "slayer_xp"
+            "@from": "slayer_xp",
+            "key": "normal_slayers_with_t5"
         }
     },
     "voidgloom": {
