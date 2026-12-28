@@ -4,7 +4,8 @@
     "^Traveling Zoo .*",
     "᠅ (?:Mithril|Gemstone|Glacite): [\\d,.]+",
     " (?:Platinum|Diamond|Gold|Silver|Bronze) has \\+[\\d,.]+k?",
-    "Waiting on party leader!"
+    "Waiting on party leader!",
+    "Auto-closing in: (?:[\\d:]+|soon)"
   ],
   "BroodmotherEvent.broodmotherRegex": " ?Broodmother: (?<state>.*)",
   "AreaElement.gardenPlotComponentRegex": "\\s*(?:Plot -.+|Locked)"
